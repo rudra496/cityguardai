@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import "./globals.css";
 
-const siteUrl = "https://rudra496.github.io/cityguardai";
+const siteUrl = "https://rudrasarker.is-a.dev/cityguardai";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
